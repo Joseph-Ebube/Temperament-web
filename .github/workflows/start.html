@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperament Assessment</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+</head>
+
+<body class="min-h-screen flex items-center justify-center font-sans bg-gradient-to-b from-blue-50 via-white to-indigo-100 text-gray-800">
+
+
+  <div id="app" class="w-full max-w-xl p-6 bg-white rounded-2xl shadow-lg flex flex-col items-center">
+
+<!-- Welcome Screen -->
+<div id="welcome-screen" class="w-full text-center space-y-6 animate-fade-slide-up">
+  <h1 class="text-3xl md:text-4xl font-bold text-gray-800 animate-fade-slide-up" style="animation-delay: 0.1s;">
+    Discover Your Temperament
+  </h1>
+  <p class="text-gray-600 max-w-md mx-auto animate-fade-slide-up" style="animation-delay: 0.3s;">
+    Answer a few questions to understand your natural patterns of thought and behavior.
+  </p>
+  <button id="start-btn"
+          class="mt-4 px-8 py-3 rounded-xl bg-gradient-to-r from-blue-500 via-blue-600 to-indigo-600 text-white font-semibold shadow-lg pulse-hover transition transform hover:scale-105 animate-fade-slide-up"
+          style="animation-delay: 0.5s;">
+    Start Assessment
+  </button>
+</div>
+
+<style>
+  /* ====== ANIMATION ====== */
+  @keyframes fade-slide-up {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes pulse-btn {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+
+  .animate-fade-slide-up { opacity: 0; transform: translateY(30px); }
+  .pulse-hover { display: inline-block; transition: all 0.5s ease; }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Animate fade-slide-up elements
+    const fadeElements = document.querySelectorAll('.animate-fade-slide-up');
+    fadeElements.forEach((el, i) => {
+      setTimeout(() => {
+        el.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+        el.style.opacity = 1;
+        el.style.transform = 'translateY(0)';
+      }, i * 200);
+    });
+
+    // Button hover pulse
+    const btn = document.getElementById('start-btn');
+    btn.addEventListener('mouseenter', () => {
+      btn.style.animation = 'pulse-btn 1.5s infinite';
+    });
+    btn.addEventListener('mouseleave', () => {
+      btn.style.animation = 'none';
+    });
+  });
+</script>
+
+
+    <!-- Question Card -->
+    <div id="question-card"
+         class="w-full space-y-6 hidden opacity-0 transition-all duration-500">
+
+      <div class="flex justify-between items-center">
+        <h2 id="question-text" class="text-xl font-semibold text-gray-800"></h2>
+        <span id="progress-text" class="text-gray-500"></span>
+      </div>
+
+      <div id="options-container" class="grid grid-cols-1 gap-4"></div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen"
+         class="w-full text-center hidden opacity-0 transition-all duration-500 space-y-4">
+
+      <h2 class="text-2xl font-bold text-gray-800">Your Temperament</h2>
+      <p id="primary-temp" class="text-blue-600 font-semibold"></p>
+      <p id="secondary-temp" class="text-green-600 font-semibold"></p>
+      <p id="result-explanation" class="text-gray-700"></p>
+
+<button
+  id="stage2-btn"
+  class="mt-4 px-8 py-3 rounded-xl bg-gradient-to-r from-purple-500 via-purple-600 to-indigo-500
+         text-white font-semibold shadow-lg pulse-hover transition transform hover:scale-105 hover:from-indigo-500 hover:to-purple-600">
+  Take Stage 2 Test
+</button>
+<button
+  id="back-home-btn"
+  class="mt-4 px-8 py-3 rounded-xl bg-gradient-to-r from-gray-400 via-gray-500 to-gray-600
+         text-white font-semibold shadow-lg pulse-hover transition transform hover:scale-105"
+  style="display: none;">
+  Back to Home
+</button>
+
+<style>
+  /* ====== BUTTON PULSE ANIMATION ====== */
+  @keyframes pulse-btn {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+  .pulse-hover { display: inline-block; transition: all 0.5s ease; }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn2 = document.getElementById('stage2-btn');
+    btn2.addEventListener('mouseenter', () => {
+      btn2.style.animation = 'pulse-btn 1.5s infinite';
+    });
+    btn2.addEventListener('mouseleave', () => {
+      btn2.style.animation = 'none';
+    });
+  });
+</script>
+
+  </div>
+
+  </div>
+
+  <!-- MAIN SCRIPT -->
+  <script type="module" src="./script.js"></script>
+
+
+</body>
+</html>

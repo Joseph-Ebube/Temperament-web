@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperament Assessment – Introduction</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* ====== ANIMATIONS ====== */
+    @keyframes fade-slide-up {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fade-slide-left {
+      0% { opacity: 0; transform: translateX(-50px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes pulse-btn {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .animate-fade-slide-up { opacity: 0; transform: translateY(30px); }
+    .animate-fade-slide-left { opacity: 0; transform: translateX(-50px); }
+    .pulse-hover { display: inline-block; transition: all 0.5s ease; }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-slate-50 via-white to-slate-100 text-slate-800 leading-relaxed font-sans">
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="max-w-6xl mx-auto px-6 py-28 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-6 animate-fade-slide-up">
+      Understand Your Temperament
+    </h1>
+    <p class="max-w-2xl mx-auto text-lg text-slate-600 mb-12 animate-fade-slide-up" style="animation-delay: 0.3s;">
+      This is not a test to label you. It’s a reflective guide designed to help you understand
+      how you naturally respond to the world — calmly, honestly, and without judgment.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-6 justify-center animate-fade-slide-up" style="animation-delay: 0.6s;">
+      <a href="start.html" class="pulse-hover px-10 py-3 rounded-xl bg-gradient-to-r from-blue-500 via-blue-600 to-indigo-600 text-white font-semibold shadow-xl hover:from-indigo-500 hover:to-blue-500 transition transform">
+        Begin Assessment
+      </a>
+      <a href="#how-it-works" class="pulse-hover px-10 py-3 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 transition transform">
+        Learn How It Works
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= WHAT IS TEMPERAMENT ================= -->
+  <section class="py-28">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-semibold mb-10 text-center animate-fade-slide-up">What Is Temperament?</h2>
+      <div class="grid md:grid-cols-2 gap-12 text-slate-600 animate-fade-slide-up" style="animation-delay: 0.3s;">
+        <p>
+          Temperament refers to your natural emotional and behavioral tendencies — how you react,
+          process experiences, and regain balance. The idea dates back to early psychology and
+          has evolved into modern behavioral science.
+        </p>
+        <p>
+          Unlike personality traits, temperament is not about who you try to be. It reflects
+          your default patterns, especially under stress, pressure, or strong emotion.
+        </p>
+      </div>
+
+      <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="p-6 rounded-2xl bg-gradient-to-tr from-blue-100 via-blue-50 to-white border shadow-lg hover:shadow-2xl transition transform hover:-translate-y-3 animate-fade-slide-up" style="animation-delay: 0.4s;">
+          <h3 class="font-semibold mb-2 text-blue-600">Choleric</h3>
+          <p class="text-sm text-slate-700">Decisive, driven, action‑oriented</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-gradient-to-tr from-teal-100 via-teal-50 to-white border shadow-lg hover:shadow-2xl transition transform hover:-translate-y-3 animate-fade-slide-up" style="animation-delay: 0.5s;">
+          <h3 class="font-semibold mb-2 text-teal-500">Sanguine</h3>
+          <p class="text-sm text-slate-700">Expressive, optimistic, energetic</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-gradient-to-tr from-violet-100 via-violet-50 to-white border shadow-lg hover:shadow-2xl transition transform hover:-translate-y-3 animate-fade-slide-up" style="animation-delay: 0.6s;">
+          <h3 class="font-semibold mb-2 text-violet-500">Melancholic</h3>
+          <p class="text-sm text-slate-700">Thoughtful, analytical, reflective</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-gradient-to-tr from-indigo-100 via-indigo-50 to-white border shadow-lg hover:shadow-2xl transition transform hover:-translate-y-3 animate-fade-slide-up" style="animation-delay: 0.7s;">
+          <h3 class="font-semibold mb-2 text-indigo-500">Phlegmatic</h3>
+          <p class="text-sm text-slate-700">Calm, steady, supportive</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-16 animate-fade-slide-up" style="animation-delay: 0.8s;">
+        <a href="start.html" class="pulse-hover px-10 py-3 rounded-xl bg-gradient-to-r from-blue-500 via-blue-600 to-indigo-600 text-white font-semibold shadow-xl hover:from-indigo-500 hover:to-blue-500 transition transform">
+          Take the Assessment
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section id="how-it-works" class="py-28">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-semibold mb-12 text-center animate-fade-slide-up">How This Assessment Works</h2>
+
+      <div class="space-y-12">
+        <div class="flex gap-6 animate-fade-slide-left" style="animation-delay: 0.3s;">
+          <div class="text-blue-600 font-bold text-3xl flex-shrink-0">01</div>
+          <div>
+            <h3 class="font-semibold mb-2">Stage One</h3>
+            <p class="text-slate-600">Short reflective questions to identify dominant tendencies.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-6 animate-fade-slide-left" style="animation-delay: 0.4s;">
+          <div class="text-teal-500 font-bold text-3xl flex-shrink-0">02</div>
+          <div>
+            <h3 class="font-semibold mb-2">Your Result</h3>
+            <p class="text-slate-600">You’ll see your primary and secondary temperament with a clear explanation.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-6 animate-fade-slide-left" style="animation-delay: 0.5s;">
+          <div class="text-violet-500 font-bold text-3xl flex-shrink-0">03</div>
+          <div>
+            <h3 class="font-semibold mb-2">Optional Stage Two</h3>
+            <p class="text-slate-600">A deeper follow‑up if your tendencies are closely balanced.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-20 flex justify-center animate-fade-slide-up" style="animation-delay: 0.6s;">
+        <a href="start.html" class="pulse-hover px-12 py-4 rounded-xl bg-gradient-to-r from-blue-500 via-blue-600 to-indigo-600 text-white font-semibold shadow-xl hover:from-indigo-500 hover:to-blue-500 transition transform">
+          Start Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GUIDANCE ================= -->
+  <section class="bg-gradient-to-b from-slate-50 via-white to-slate-100 py-28">
+    <div class="max-w-4xl mx-auto px-6 text-center animate-fade-slide-up">
+      <h2 class="text-3xl font-semibold mb-6">Before You Begin</h2>
+      <p class="text-slate-600 mb-8">
+        Take a moment to slow down. Answer honestly, based on how you naturally respond — not how
+        you wish to be perceived. There are no right or wrong answers.
+      </p>
+
+      <ul class="text-left max-w-xl mx-auto space-y-4 text-slate-600">
+        <li>• Answer based on instinct, not overthinking</li>
+        <li>• Choose what feels most natural, not ideal</li>
+        <li>• Pause if a question feels emotionally heavy</li>
+      </ul>
+
+      <div class="mt-12">
+        <a href="start.html" class="pulse-hover px-10 py-3 rounded-xl bg-gradient-to-r from-blue-500 via-blue-600 to-indigo-600 text-white font-semibold shadow-xl hover:from-indigo-500 hover:to-blue-500 transition transform">
+          I’m Ready to Begin
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DISCLAIMER ================= -->
+  <section class="py-20">
+    <div class="max-w-3xl mx-auto px-6 text-center text-sm text-slate-500 animate-fade-slide-up">
+      <p>
+        This assessment is a self‑reflection tool and not a medical or psychological diagnosis.
+        Results are not fixed labels and may change over time.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= JS FOR ANIMATIONS ================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // FADE + SLIDE UP
+      const fadeUpElements = document.querySelectorAll('.animate-fade-slide-up');
+      fadeUpElements.forEach((el, i) => {
+        setTimeout(() => {
+          el.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+          el.style.opacity = 1;
+          el.style.transform = 'translateY(0)';
+        }, i * 200);
+      });
+
+      // SLIDE LEFT ON SCROLL
+      const fadeLeftElements = document.querySelectorAll('.animate-fade-slide-left');
+      function checkSlideLeft() {
+        const triggerBottom = window.innerHeight * 0.85;
+        fadeLeftElements.forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if(rect.top < triggerBottom) {
+            el.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+            el.style.opacity = 1;
+            el.style.transform = 'translateX(0)';
+          }
+        });
+      }
+      window.addEventListener('scroll', checkSlideLeft);
+      checkSlideLeft();
+
+      // BUTTON HOVER EFFECTS
+      const buttons = document.querySelectorAll('.pulse-hover');
+      buttons.forEach(btn => {
+        btn.addEventListener('mouseenter', () => {
+          btn.style.animation = 'pulse-btn 1.5s infinite';
+        });
+        btn.addEventListener('mouseleave', () => {
+          btn.style.animation = 'none';
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
